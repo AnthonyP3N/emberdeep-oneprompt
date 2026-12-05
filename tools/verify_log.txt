@@ -1,0 +1,48 @@
+AC-02 PASS {"ascii_non_ascii_files": {}, "node_check_exit": 0, "node_check_stderr": "", "doctype_first": true, "meta_utf8": true, "inline_js_lines": 1798}
+AC-02 PASS {"math_random_occurrences": 0}
+AC-03 PASS {"same_seed_identical_floors_1_to_5": true, "different_seed_differs_per_floor": [true, true, true, true, true]}
+AC-03 PASS {"hud_seed": "ABC123", "screenshot": "tools/shots/ac03_hud_seed.png"}
+AC-03 PASS {"title_autoseed": "GEGCMM", "typed_on_title": "QUEST7", "run_seed": "QUEST7", "floor1_matches_newRun": true}
+AC-03 PASS {"url": "index.html?seed=URL42X", "title_seed": "URL42X", "run_seed": "URL42X", "floor1_matches_newRun": true}
+AC-04 PASS {"seeds": 30, "floors_checked": 150, "failures": [], "min_enemy_chebyshev_distance_at_start": 7}
+AC-04 PASS {"extra_stress_seeds": 300, "generation_exceptions": 0, "min_dist": 7, "unreachable_exits": 0, "floor5_without_warden": 0}
+AC-05 PASS {"idle_1500ms_state_identical": true, "turn": 0}
+AC-05 PASS {"one_key_one_turn": [0, 1, 2]}
+AC-05 PASS {"keys_sent_synchronously": ["1", "Enter", "Space", "Space", "ArrowRight"], "fsm_after": "ANIMATING", "turns_spent": 1, "mp_after": 7}
+AC-05 PASS {"fsm_after_400ms": "PLAYER_INPUT", "max_block_ms": "<=250 by design (beam 200)"}
+lit unseen tiles [] player {'x': 6, 'y': 11}
+AC-06 PASS {"fov_radius": 7, "visible_tiles": 55, "remembered_tiles": 16, "unseen_tiles": 1079, "mean_luma_visible_floor": 52.9, "mean_luma_remembered_floor": 20.0, "max_luma_unseen_floor": 0.0, "screenshot": "tools/shots/ac06_fov_fog.png"}
+AC-07 PASS {"mp_0_to": 2, "rat_hp_3_to": 1, "log": ["Floor 1 - Flooded Cellars. Bump into rats to strike. Find the stairs and press > to descend. ? = help.", "You hit the Grave Rat for 2."]}
+AC-07 PASS {"wait_mp": [2, 3], "wait_torch": [299, 298]}
+AC-08 PASS {"bolt_preview": {"kind": "spell", "slot": 1, "dx": 1, "dy": 0, "cx": 4, "cy": 5}, "esc_cancel_mp_turn": [10, 0], "step_preview_cursor": [8, 5], "rightclick_cancel_mp_turn": [10, 0], "screenshots": ["tools/shots/ac08_ember_bolt_preview.png", "tools/shots/ac08_shadow_step_preview.png"]}
+AC-08 PASS {"step_cursor_start": [8, 5], "cursor_after_ArrowDown": [8, 6], "bolt_cast_mp": [10, 7], "bolt_log": ["Your Ember Bolt hits the Grave Rat for 4.", "The Grave Rat is destroyed."], "step_cast_mp": [7, 3], "step_moved_from_to": [{"x": 4, "y": 5}, {"x": 8, "y": 6}]}
+AC-09 PASS {"disguises_per_seed": {"DISGA": ["Rose Potion", "Ochre Potion", "Bile Potion", "Cobalt Potion", "Scroll titled RAX QUO", "Scroll titled THAL BEL", "Scroll titled IL ARK", "Scroll titled OTH MOR"], "DISGB": ["Violet Potion", "Ochre Potion", "Crimson Potion", "Cobalt Potion", "Scroll titled KESH MOR"
+AC-09 PASS {"known_after_pickup": false, "known_after_carrying_3_turns": false, "after_drinking": ["IDENTIFIED! The Ashen Potion is a Potion of Stoneskin."], "identifying_actions": "drink, read, throw (game-design.md section 9)"}
+AC-09 PASS {"after_throw_remaining_stack": {"slot": 1, "category": "potion", "name": "Potion of Mana Surge", "known": true, "throwable": true, "count": 1}, "rules": {"throwIdentifies": true, "hasThrow": true}}
+AC-09 PASS {"used_at_1hp_name_hp_screen": [["Potion of Mend Wounds", 6, "playing", null], ["Potion of Mana Surge", 1, "playing", null], ["Potion of Stoneskin", 1, "playing", null], ["Potion of Confusion", 1, "playing", null], ["Scroll of Clairvoyance", 1, "playing", null], ["Scroll of Haste", 1, "playing", nul
+AC-09 PASS {"effects": {"good": ["Mend Wounds", "Mana Surge", "Stoneskin", "Clairvoyance", "Haste"], "risky": ["Confusion", "Thunderclap", "Rust"]}, "categories": ["Murky Potions (drink / throw)", "Unmarked Scrolls (read)"]}
+AC-11 PASS {"grave_rat_walked_to_adjacent": {"type": "Grave Rat", "x": 40, "y": 14, "hp": 3, "maxHp": 3, "dmg": 1, "awake": true, "warded": false, "armor": 0, "stun": 0, "confused": 0, "aiming": false, "windup": 0, "stagger": 0}, "bite_damage": 1}
+AC-11 PASS {"wisp_after_melee": {"hp": 5, "warded": true}, "wisp_after_ember_bolt": {"hp": 1, "warded": false}, "wisp_after_second_melee": "destroyed"}
+AC-11 PASS {"mana_leech_mp_8_plus_wait_1_minus_drain_2": 7, "log": "The Mana Leech bites you for 1 and drains 2 MP."}
+AC-11 PASS {"gargoyle_stationary": true, "lane_tiles_telegraphed": 7, "bolt_damage_next_turn": 4, "screenshot": "tools/shots/ac10_gargoyle_lane_telegraph.png"}
+AC-10 PASS {"gargoyle_lane_marked_turn_before": true, "damage": 4, "cap": 4}
+AC-10 PASS {"dodged_by_stepping_out_of_lane": true, "log": ["A Gargoyle Sentry locks onto your lane! Step out of the orange line.", "The stone bolt cracks against empty floor. Dodged!"]}
+AC-10 PASS {"windup_marked_turns": [2, 1], "slam_tiles": 14, "slam_damage": 4, "warden_staggered_turns": 3, "warden_armor_while_staggered": 0, "screenshot": "tools/shots/ac10_warden_slam_telegraph.png"}
+AC-11 PASS {"heart_warden": "2-turn telegraphed slam verified above; seals and bypass in AC-12"}
+AC-12 PASS {"bot_runs": 60, "bot_wins": 42, "win_turns_median": 426.0, "note": "rule-abiding bot (no god mode / debug), explores without map knowledge, wins by Shadow Step bypass"}
+AC-12 PASS {"warden_killed": true, "seals_after_kill": 0, "relight_screen": "victory", "screenshot": "tools/shots/ac12_victory.png"}
+AC-12 PASS {"walking_into_seal_blocked": true, "shadow_step_onto_altar_with_warden_alive": true, "relight_screen": "victory"}
+AC-13 PASS {"death_screen": "dead", "cause": "a Grave Rat", "restart_wallclock_s": 0.011, "restart_inpage_ms": 1.8, "new_seed": "2WMXMH", "old_seed": "DIE2", "floor": 1, "hp": 10, "turn": 0, "screenshot": "tools/shots/ac13_death_summary.png"}
+AC-13 PASS {"shift_r_midrun_new_seed": ["CTK4KW", "CQ2W7H"]}
+AC-14 PASS {"best_before_reload": {"deepest": 5, "bestTurns": 1, "totalKills": 1351, "wins": 44, "runs": 65, "bestSeed": "BOSS2", "bestSeedFloor": 5}, "best_after_reload": {"deepest": 5, "bestTurns": 1, "totalKills": 1351, "wins": 44, "runs": 65, "bestSeed": "BOSS2", "bestSeedFloor": 5}, "storage_key": ["ember
+AC-15 PASS {"layout": {"canvas": {"x": 0, "y": 0, "w": 960, "h": 680}, "map": {"x": 20, "y": 80, "w": 920, "h": 500}, "hud": {"x": 0, "y": 0, "w": 960, "h": 76}, "log": {"x": 0, "y": 584, "w": 960, "h": 96}}, "log_tail_4": ["The keep is cold. Relight the Heartflame five floors below before your torch dies.", "
+AC-16 PASS {"shake_right_after_hit": 2.96, "shake_after_260ms": 0, "active_after_760ms": 0, "kinds_right_after_hit": ["float", "lunge", "flash", "float"]}
+KEYS {'ArrowUp': True, 'ArrowDown': True, 'ArrowLeft': True, 'ArrowRight': True, 'w': True, 'a': True, 's': True, 'd': True, 'k': True, 'j': True, 'h': True, 'l': True, 'y': True, 'u': True, 'b': True, 'n': True, "wait ' '": True, "wait '.'": True, 'spell 1': True, 'spell 2': True, 'spell 3': True, 'spell 4': True, 'inventory i': True, 'inventory e': True, 'inventory number uses': True, 'T + direction throws': True, '? help, any key closes': True, 'M mute': True, 'descend >': True, 'descend Enter': True, 'transition skippable with Enter': True, 'R on death screen': True, 'Enter relights on Floor 5, R on victory screen': True}
+AC-17 PASS {"keys": {"ArrowUp": true, "ArrowDown": true, "ArrowLeft": true, "ArrowRight": true, "w": true, "a": true, "s": true, "d": true, "k": true, "j": true, "h": true, "l": true, "y": true, "u": true, "b": true, "n": true, "wait ' '": true, "wait '.'": true, "spell 1": true, "spell 2": true, "spell 3": tr
+AC-18 PASS {"two_enemies_in_line": {"type": "throw", "ok": true, "spent": true, "msg": "", "land": {"x": 14, "y": 12}, "hit": "Grave Rat"}, "first_enemy_confused": 5, "wall_at_distance": 3, "wall_throw": {"type": "throw", "ok": true, "spent": true, "msg": "", "land": {"x": 4, "y": 20}, "hit": null}}
+AC-19 PASS {"torch_drain_over_10_waits": 10, "descend_does_not_refill": [290, 289], "fov_radius_at_0": 2, "hp_over_10_dark_turns": [10, 10, 10, 10, 9, 9, 9, 9, 9, 8, 8], "after_oil_flask": 80, "fov_radius_after_oil": 7, "screenshot": "tools/shots/ac19_darkness.png"}
+AC-20 PASS {"features": {"Frost Ward (5 MP, 3 dmg adjacent, stun 2)": true, "Mending Light (4 MP, +3 HP)": true, "Longsword 3 dmg": true, "Warhammer 30% stun (stuns in 30 swings)": true, "Rune Trap 3-turn cycle, 2 dmg": true, "floating numbers / hit flash / shake / lunge / recoil": true, "floor transition (900
+AC-21 PASS {"runs": 60, "floor1_cleared": 60, "wins": 42, "deaths_by_floor": {"1": 0, "2": 0, "3": 0, "4": 10, "5": 8}, "per_floor": {"1": {"n": 60, "avg_turns": 79, "avg_hp_lost": 2.2}, "2": {"n": 60, "avg_turns": 84, "avg_hp_lost": 2.5}, "3": {"n": 60, "avg_turns": 94, "avg_hp_lost": 4.3}, "4": {"n": 60, "av
+AC-10 PASS {"max_single_hit_over_60_bot_runs": 4, "cap": "floor(0.4 x 10) = 4"}
+AC-01 PASS {"url": "file://.../game/index.html", "console_errors": [], "network_requests": [], "requests_seen": ["index.html", "levels.js"]}
+SUMMARY {'AC-01': True, 'AC-02': True, 'AC-03': True, 'AC-04': True, 'AC-05': True, 'AC-06': True, 'AC-07': True, 'AC-08': True, 'AC-09': True, 'AC-10': True, 'AC-11': True, 'AC-12': True, 'AC-13': True, 'AC-14': True, 'AC-15': True, 'AC-16': True, 'AC-17': True, 'AC-18': True, 'AC-19': True, 'AC-20': True, 'AC-21': True}

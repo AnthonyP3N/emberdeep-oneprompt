@@ -1,0 +1,2112 @@
+[
+ {
+  "seed": "BOT7",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 356,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 106,
+    "dmg": 3,
+    "torch": 248
+   },
+   "2": {
+    "turns": 68,
+    "dmg": 6,
+    "torch": 267
+   },
+   "3": {
+    "turns": 75,
+    "dmg": 4,
+    "torch": 226
+   },
+   "4": {
+    "turns": 58,
+    "dmg": 0,
+    "torch": 168
+   },
+   "5": {
+    "turns": 49,
+    "dmg": 8,
+    "torch": 199
+   }
+  },
+  "kills": 17
+ },
+ {
+  "seed": "BOT38",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 404,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 68,
+    "dmg": 2,
+    "torch": 289
+   },
+   "2": {
+    "turns": 122,
+    "dmg": 2,
+    "torch": 252
+   },
+   "3": {
+    "turns": 106,
+    "dmg": 5,
+    "torch": 268
+   },
+   "4": {
+    "turns": 77,
+    "dmg": 4,
+    "torch": 191
+   },
+   "5": {
+    "turns": 31,
+    "dmg": 2,
+    "torch": 160
+   }
+  },
+  "kills": 25
+ },
+ {
+  "seed": "BOT69",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 419,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 88,
+    "dmg": 2,
+    "torch": 291
+   },
+   "2": {
+    "turns": 97,
+    "dmg": 5,
+    "torch": 244
+   },
+   "3": {
+    "turns": 63,
+    "dmg": 1,
+    "torch": 276
+   },
+   "4": {
+    "turns": 91,
+    "dmg": 2,
+    "torch": 185
+   },
+   "5": {
+    "turns": 80,
+    "dmg": 2,
+    "torch": 185
+   }
+  },
+  "kills": 24
+ },
+ {
+  "seed": "BOT100",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 463,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 73,
+    "dmg": 3,
+    "torch": 277
+   },
+   "2": {
+    "turns": 82,
+    "dmg": 5,
+    "torch": 288
+   },
+   "3": {
+    "turns": 102,
+    "dmg": 8,
+    "torch": 240
+   },
+   "4": {
+    "turns": 98,
+    "dmg": 10,
+    "torch": 217
+   },
+   "5": {
+    "turns": 108,
+    "dmg": 12,
+    "torch": 189
+   }
+  },
+  "kills": 27
+ },
+ {
+  "seed": "BOT131",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 474,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 106,
+    "dmg": 5,
+    "torch": 290
+   },
+   "2": {
+    "turns": 79,
+    "dmg": 4,
+    "torch": 254
+   },
+   "3": {
+    "turns": 91,
+    "dmg": 8,
+    "torch": 292
+   },
+   "4": {
+    "turns": 104,
+    "dmg": 1,
+    "torch": 268
+   },
+   "5": {
+    "turns": 94,
+    "dmg": 14,
+    "torch": 174
+   }
+  },
+  "kills": 27
+ },
+ {
+  "seed": "BOT162",
+  "won": false,
+  "died": "a Mana Leech",
+  "floor": 4,
+  "turns": 275,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 64,
+    "dmg": 2,
+    "torch": 282
+   },
+   "2": {
+    "turns": 65,
+    "dmg": 2,
+    "torch": 285
+   },
+   "3": {
+    "turns": 79,
+    "dmg": 3,
+    "torch": 293
+   },
+   "4": {
+    "turns": 67,
+    "dmg": 12,
+    "torch": 269
+   }
+  },
+  "kills": 20
+ },
+ {
+  "seed": "BOT193",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 427,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 75,
+    "dmg": 4,
+    "torch": 283
+   },
+   "2": {
+    "turns": 58,
+    "dmg": 1,
+    "torch": 296
+   },
+   "3": {
+    "turns": 89,
+    "dmg": 6,
+    "torch": 250
+   },
+   "4": {
+    "turns": 115,
+    "dmg": 2,
+    "torch": 215
+   },
+   "5": {
+    "turns": 90,
+    "dmg": 18,
+    "torch": 205
+   }
+  },
+  "kills": 24
+ },
+ {
+  "seed": "BOT224",
+  "won": false,
+  "died": "a Warded Wisp",
+  "floor": 4,
+  "turns": 269,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 88,
+    "dmg": 3,
+    "torch": 261
+   },
+   "2": {
+    "turns": 60,
+    "dmg": 1,
+    "torch": 201
+   },
+   "3": {
+    "turns": 64,
+    "dmg": 1,
+    "torch": 137
+   },
+   "4": {
+    "turns": 57,
+    "dmg": 10,
+    "torch": 160
+   }
+  },
+  "kills": 11
+ },
+ {
+  "seed": "BOT255",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 425,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 72,
+    "dmg": 1,
+    "torch": 259
+   },
+   "2": {
+    "turns": 77,
+    "dmg": 2,
+    "torch": 262
+   },
+   "3": {
+    "turns": 104,
+    "dmg": 4,
+    "torch": 280
+   },
+   "4": {
+    "turns": 97,
+    "dmg": 2,
+    "torch": 224
+   },
+   "5": {
+    "turns": 75,
+    "dmg": 4,
+    "torch": 227
+   }
+  },
+  "kills": 25
+ },
+ {
+  "seed": "BOT286",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 412,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 63,
+    "dmg": 1,
+    "torch": 283
+   },
+   "2": {
+    "turns": 76,
+    "dmg": 2,
+    "torch": 294
+   },
+   "3": {
+    "turns": 89,
+    "dmg": 5,
+    "torch": 205
+   },
+   "4": {
+    "turns": 99,
+    "dmg": 3,
+    "torch": 186
+   },
+   "5": {
+    "turns": 85,
+    "dmg": 2,
+    "torch": 181
+   }
+  },
+  "kills": 28
+ },
+ {
+  "seed": "BOT317",
+  "won": false,
+  "died": "a Mana Leech",
+  "floor": 5,
+  "turns": 446,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 119,
+    "dmg": 2,
+    "torch": 296
+   },
+   "2": {
+    "turns": 95,
+    "dmg": 3,
+    "torch": 295
+   },
+   "3": {
+    "turns": 78,
+    "dmg": 7,
+    "torch": 277
+   },
+   "4": {
+    "turns": 86,
+    "dmg": 2,
+    "torch": 241
+   },
+   "5": {
+    "turns": 68,
+    "dmg": 9,
+    "torch": 173
+   }
+  },
+  "kills": 24
+ },
+ {
+  "seed": "BOT348",
+  "won": false,
+  "died": "a Warded Wisp",
+  "floor": 5,
+  "turns": 372,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 95,
+    "dmg": 2,
+    "torch": 275
+   },
+   "2": {
+    "turns": 76,
+    "dmg": 4,
+    "torch": 292
+   },
+   "3": {
+    "turns": 84,
+    "dmg": 6,
+    "torch": 288
+   },
+   "4": {
+    "turns": 55,
+    "dmg": 4,
+    "torch": 256
+   },
+   "5": {
+    "turns": 62,
+    "dmg": 8,
+    "torch": 258
+   }
+  },
+  "kills": 18
+ },
+ {
+  "seed": "BOT379",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 455,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 72,
+    "dmg": 3,
+    "torch": 232
+   },
+   "2": {
+    "turns": 90,
+    "dmg": 1,
+    "torch": 275
+   },
+   "3": {
+    "turns": 95,
+    "dmg": 4,
+    "torch": 294
+   },
+   "4": {
+    "turns": 137,
+    "dmg": 4,
+    "torch": 178
+   },
+   "5": {
+    "turns": 61,
+    "dmg": 12,
+    "torch": 197
+   }
+  },
+  "kills": 26
+ },
+ {
+  "seed": "BOT410",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 385,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 80,
+    "dmg": 2,
+    "torch": 251
+   },
+   "2": {
+    "turns": 65,
+    "dmg": 1,
+    "torch": 296
+   },
+   "3": {
+    "turns": 84,
+    "dmg": 2,
+    "torch": 268
+   },
+   "4": {
+    "turns": 103,
+    "dmg": 4,
+    "torch": 245
+   },
+   "5": {
+    "turns": 53,
+    "dmg": 1,
+    "torch": 250
+   }
+  },
+  "kills": 24
+ },
+ {
+  "seed": "BOT441",
+  "won": false,
+  "died": "a Mana Leech",
+  "floor": 4,
+  "turns": 257,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 58,
+    "dmg": 2,
+    "torch": 290
+   },
+   "2": {
+    "turns": 54,
+    "dmg": 1,
+    "torch": 278
+   },
+   "3": {
+    "turns": 97,
+    "dmg": 8,
+    "torch": 221
+   },
+   "4": {
+    "turns": 48,
+    "dmg": 16,
+    "torch": 253
+   }
+  },
+  "kills": 12
+ },
+ {
+  "seed": "BOT472",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 466,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 91,
+    "dmg": 2,
+    "torch": 288
+   },
+   "2": {
+    "turns": 93,
+    "dmg": 4,
+    "torch": 257
+   },
+   "3": {
+    "turns": 102,
+    "dmg": 8,
+    "torch": 217
+   },
+   "4": {
+    "turns": 80,
+    "dmg": 4,
+    "torch": 217
+   },
+   "5": {
+    "turns": 100,
+    "dmg": 6,
+    "torch": 197
+   }
+  },
+  "kills": 22
+ },
+ {
+  "seed": "BOT503",
+  "won": false,
+  "died": "a Mana Leech",
+  "floor": 4,
+  "turns": 315,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 73,
+    "dmg": 2,
+    "torch": 282
+   },
+   "2": {
+    "turns": 84,
+    "dmg": 3,
+    "torch": 277
+   },
+   "3": {
+    "turns": 113,
+    "dmg": 3,
+    "torch": 200
+   },
+   "4": {
+    "turns": 45,
+    "dmg": 16,
+    "torch": 155
+   }
+  },
+  "kills": 16
+ },
+ {
+  "seed": "BOT534",
+  "won": false,
+  "died": "a Mana Leech",
+  "floor": 4,
+  "turns": 285,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 88,
+    "dmg": 1,
+    "torch": 295
+   },
+   "2": {
+    "turns": 78,
+    "dmg": 1,
+    "torch": 243
+   },
+   "3": {
+    "turns": 78,
+    "dmg": 5,
+    "torch": 262
+   },
+   "4": {
+    "turns": 41,
+    "dmg": 8,
+    "torch": 221
+   }
+  },
+  "kills": 16
+ },
+ {
+  "seed": "BOT565",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 458,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 75,
+    "dmg": 4,
+    "torch": 289
+   },
+   "2": {
+    "turns": 99,
+    "dmg": 4,
+    "torch": 295
+   },
+   "3": {
+    "turns": 95,
+    "dmg": 5,
+    "torch": 295
+   },
+   "4": {
+    "turns": 92,
+    "dmg": 4,
+    "torch": 271
+   },
+   "5": {
+    "turns": 97,
+    "dmg": 14,
+    "torch": 254
+   }
+  },
+  "kills": 27
+ },
+ {
+  "seed": "BOT596",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 363,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 51,
+    "dmg": 1,
+    "torch": 291
+   },
+   "2": {
+    "turns": 93,
+    "dmg": 3,
+    "torch": 290
+   },
+   "3": {
+    "turns": 80,
+    "dmg": 3,
+    "torch": 269
+   },
+   "4": {
+    "turns": 94,
+    "dmg": 4,
+    "torch": 211
+   },
+   "5": {
+    "turns": 45,
+    "dmg": 2,
+    "torch": 246
+   }
+  },
+  "kills": 22
+ },
+ {
+  "seed": "BOT627",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 427,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 80,
+    "dmg": 3,
+    "torch": 280
+   },
+   "2": {
+    "turns": 79,
+    "dmg": 1,
+    "torch": 297
+   },
+   "3": {
+    "turns": 121,
+    "dmg": 4,
+    "torch": 276
+   },
+   "4": {
+    "turns": 81,
+    "dmg": 0,
+    "torch": 219
+   },
+   "5": {
+    "turns": 66,
+    "dmg": 2,
+    "torch": 153
+   }
+  },
+  "kills": 23
+ },
+ {
+  "seed": "BOT658",
+  "won": false,
+  "died": "the Heart Warden",
+  "floor": 5,
+  "turns": 675,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 84,
+    "dmg": 1,
+    "torch": 293
+   },
+   "2": {
+    "turns": 117,
+    "dmg": 1,
+    "torch": 231
+   },
+   "3": {
+    "turns": 74,
+    "dmg": 3,
+    "torch": 293
+   },
+   "4": {
+    "turns": 69,
+    "dmg": 0,
+    "torch": 224
+   },
+   "5": {
+    "turns": 331,
+    "dmg": 167,
+    "torch": 0
+   }
+  },
+  "kills": 24
+ },
+ {
+  "seed": "BOT689",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 383,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 71,
+    "dmg": 3,
+    "torch": 295
+   },
+   "2": {
+    "turns": 52,
+    "dmg": 1,
+    "torch": 265
+   },
+   "3": {
+    "turns": 106,
+    "dmg": 4,
+    "torch": 244
+   },
+   "4": {
+    "turns": 79,
+    "dmg": 20,
+    "torch": 245
+   },
+   "5": {
+    "turns": 75,
+    "dmg": 9,
+    "torch": 250
+   }
+  },
+  "kills": 25
+ },
+ {
+  "seed": "BOT720",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 377,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 71,
+    "dmg": 2,
+    "torch": 263
+   },
+   "2": {
+    "turns": 95,
+    "dmg": 6,
+    "torch": 248
+   },
+   "3": {
+    "turns": 60,
+    "dmg": 1,
+    "torch": 241
+   },
+   "4": {
+    "turns": 53,
+    "dmg": 0,
+    "torch": 188
+   },
+   "5": {
+    "turns": 98,
+    "dmg": 6,
+    "torch": 170
+   }
+  },
+  "kills": 21
+ },
+ {
+  "seed": "BOT751",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 450,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 58,
+    "dmg": 4,
+    "torch": 292
+   },
+   "2": {
+    "turns": 53,
+    "dmg": 1,
+    "torch": 297
+   },
+   "3": {
+    "turns": 108,
+    "dmg": 11,
+    "torch": 235
+   },
+   "4": {
+    "turns": 160,
+    "dmg": 8,
+    "torch": 155
+   },
+   "5": {
+    "turns": 71,
+    "dmg": 12,
+    "torch": 164
+   }
+  },
+  "kills": 21
+ },
+ {
+  "seed": "BOT782",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 411,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 58,
+    "dmg": 2,
+    "torch": 294
+   },
+   "2": {
+    "turns": 92,
+    "dmg": 1,
+    "torch": 248
+   },
+   "3": {
+    "turns": 95,
+    "dmg": 4,
+    "torch": 290
+   },
+   "4": {
+    "turns": 80,
+    "dmg": 6,
+    "torch": 210
+   },
+   "5": {
+    "turns": 86,
+    "dmg": 9,
+    "torch": 204
+   }
+  },
+  "kills": 23
+ },
+ {
+  "seed": "BOT813",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 478,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 97,
+    "dmg": 3,
+    "torch": 263
+   },
+   "2": {
+    "turns": 103,
+    "dmg": 1,
+    "torch": 244
+   },
+   "3": {
+    "turns": 95,
+    "dmg": 5,
+    "torch": 226
+   },
+   "4": {
+    "turns": 102,
+    "dmg": 6,
+    "torch": 204
+   },
+   "5": {
+    "turns": 81,
+    "dmg": 8,
+    "torch": 123
+   }
+  },
+  "kills": 30
+ },
+ {
+  "seed": "BOT844",
+  "won": false,
+  "died": "a Warded Wisp",
+  "floor": 5,
+  "turns": 363,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 69,
+    "dmg": 4,
+    "torch": 235
+   },
+   "2": {
+    "turns": 87,
+    "dmg": 3,
+    "torch": 288
+   },
+   "3": {
+    "turns": 95,
+    "dmg": 2,
+    "torch": 261
+   },
+   "4": {
+    "turns": 78,
+    "dmg": 4,
+    "torch": 263
+   },
+   "5": {
+    "turns": 34,
+    "dmg": 9,
+    "torch": 229
+   }
+  },
+  "kills": 21
+ },
+ {
+  "seed": "BOT875",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 482,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 74,
+    "dmg": 0,
+    "torch": 295
+   },
+   "2": {
+    "turns": 112,
+    "dmg": 2,
+    "torch": 295
+   },
+   "3": {
+    "turns": 125,
+    "dmg": 4,
+    "torch": 245
+   },
+   "4": {
+    "turns": 106,
+    "dmg": 6,
+    "torch": 219
+   },
+   "5": {
+    "turns": 65,
+    "dmg": 10,
+    "torch": 234
+   }
+  },
+  "kills": 26
+ },
+ {
+  "seed": "BOT906",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 494,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 82,
+    "dmg": 8,
+    "torch": 245
+   },
+   "2": {
+    "turns": 103,
+    "dmg": 1,
+    "torch": 201
+   },
+   "3": {
+    "turns": 76,
+    "dmg": 3,
+    "torch": 271
+   },
+   "4": {
+    "turns": 161,
+    "dmg": 2,
+    "torch": 189
+   },
+   "5": {
+    "turns": 72,
+    "dmg": 0,
+    "torch": 197
+   }
+  },
+  "kills": 28
+ },
+ {
+  "seed": "BOT937",
+  "won": false,
+  "died": "a Warded Wisp",
+  "floor": 5,
+  "turns": 390,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 77,
+    "dmg": 2,
+    "torch": 271
+   },
+   "2": {
+    "turns": 88,
+    "dmg": 6,
+    "torch": 291
+   },
+   "3": {
+    "turns": 97,
+    "dmg": 5,
+    "torch": 282
+   },
+   "4": {
+    "turns": 78,
+    "dmg": 2,
+    "torch": 284
+   },
+   "5": {
+    "turns": 50,
+    "dmg": 9,
+    "torch": 256
+   }
+  },
+  "kills": 22
+ },
+ {
+  "seed": "BOT968",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 416,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 86,
+    "dmg": 4,
+    "torch": 281
+   },
+   "2": {
+    "turns": 83,
+    "dmg": 5,
+    "torch": 231
+   },
+   "3": {
+    "turns": 77,
+    "dmg": 3,
+    "torch": 271
+   },
+   "4": {
+    "turns": 76,
+    "dmg": 4,
+    "torch": 275
+   },
+   "5": {
+    "turns": 94,
+    "dmg": 2,
+    "torch": 227
+   }
+  },
+  "kills": 26
+ },
+ {
+  "seed": "BOT999",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 379,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 51,
+    "dmg": 3,
+    "torch": 249
+   },
+   "2": {
+    "turns": 64,
+    "dmg": 1,
+    "torch": 255
+   },
+   "3": {
+    "turns": 91,
+    "dmg": 5,
+    "torch": 296
+   },
+   "4": {
+    "turns": 106,
+    "dmg": 12,
+    "torch": 234
+   },
+   "5": {
+    "turns": 67,
+    "dmg": 0,
+    "torch": 247
+   }
+  },
+  "kills": 23
+ },
+ {
+  "seed": "BOT1030",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 432,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 66,
+    "dmg": 2,
+    "torch": 295
+   },
+   "2": {
+    "turns": 50,
+    "dmg": 0,
+    "torch": 290
+   },
+   "3": {
+    "turns": 134,
+    "dmg": 4,
+    "torch": 248
+   },
+   "4": {
+    "turns": 127,
+    "dmg": 4,
+    "torch": 201
+   },
+   "5": {
+    "turns": 55,
+    "dmg": 10,
+    "torch": 146
+   }
+  },
+  "kills": 23
+ },
+ {
+  "seed": "BOT1061",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 425,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 69,
+    "dmg": 4,
+    "torch": 253
+   },
+   "2": {
+    "turns": 72,
+    "dmg": 3,
+    "torch": 277
+   },
+   "3": {
+    "turns": 102,
+    "dmg": 6,
+    "torch": 250
+   },
+   "4": {
+    "turns": 90,
+    "dmg": 1,
+    "torch": 237
+   },
+   "5": {
+    "turns": 92,
+    "dmg": 11,
+    "torch": 219
+   }
+  },
+  "kills": 24
+ },
+ {
+  "seed": "BOT1092",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 437,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 76,
+    "dmg": 3,
+    "torch": 274
+   },
+   "2": {
+    "turns": 119,
+    "dmg": 2,
+    "torch": 244
+   },
+   "3": {
+    "turns": 79,
+    "dmg": 0,
+    "torch": 276
+   },
+   "4": {
+    "turns": 83,
+    "dmg": 10,
+    "torch": 273
+   },
+   "5": {
+    "turns": 80,
+    "dmg": 6,
+    "torch": 244
+   }
+  },
+  "kills": 23
+ },
+ {
+  "seed": "BOT1123",
+  "won": false,
+  "died": "a Mana Leech",
+  "floor": 5,
+  "turns": 511,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 87,
+    "dmg": 4,
+    "torch": 269
+   },
+   "2": {
+    "turns": 79,
+    "dmg": 3,
+    "torch": 279
+   },
+   "3": {
+    "turns": 150,
+    "dmg": 3,
+    "torch": 245
+   },
+   "4": {
+    "turns": 115,
+    "dmg": 6,
+    "torch": 210
+   },
+   "5": {
+    "turns": 80,
+    "dmg": 15,
+    "torch": 210
+   }
+  },
+  "kills": 22
+ },
+ {
+  "seed": "BOT1154",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 504,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 97,
+    "dmg": 1,
+    "torch": 258
+   },
+   "2": {
+    "turns": 48,
+    "dmg": 4,
+    "torch": 274
+   },
+   "3": {
+    "turns": 169,
+    "dmg": 2,
+    "torch": 213
+   },
+   "4": {
+    "turns": 108,
+    "dmg": 4,
+    "torch": 185
+   },
+   "5": {
+    "turns": 82,
+    "dmg": 17,
+    "torch": 183
+   }
+  },
+  "kills": 23
+ },
+ {
+  "seed": "BOT1185",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 424,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 91,
+    "dmg": 1,
+    "torch": 263
+   },
+   "2": {
+    "turns": 87,
+    "dmg": 1,
+    "torch": 277
+   },
+   "3": {
+    "turns": 92,
+    "dmg": 4,
+    "torch": 239
+   },
+   "4": {
+    "turns": 74,
+    "dmg": 2,
+    "torch": 245
+   },
+   "5": {
+    "turns": 80,
+    "dmg": 10,
+    "torch": 245
+   }
+  },
+  "kills": 27
+ },
+ {
+  "seed": "BOT1216",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 428,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 85,
+    "dmg": 2,
+    "torch": 273
+   },
+   "2": {
+    "turns": 50,
+    "dmg": 1,
+    "torch": 279
+   },
+   "3": {
+    "turns": 98,
+    "dmg": 2,
+    "torch": 288
+   },
+   "4": {
+    "turns": 110,
+    "dmg": 5,
+    "torch": 258
+   },
+   "5": {
+    "turns": 85,
+    "dmg": 8,
+    "torch": 253
+   }
+  },
+  "kills": 26
+ },
+ {
+  "seed": "BOT1247",
+  "won": false,
+  "died": "a Gargoyle Sentry",
+  "floor": 4,
+  "turns": 263,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 83,
+    "dmg": 2,
+    "torch": 256
+   },
+   "2": {
+    "turns": 78,
+    "dmg": 3,
+    "torch": 238
+   },
+   "3": {
+    "turns": 85,
+    "dmg": 9,
+    "torch": 256
+   },
+   "4": {
+    "turns": 17,
+    "dmg": 9,
+    "torch": 239
+   }
+  },
+  "kills": 14
+ },
+ {
+  "seed": "BOT1278",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 422,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 93,
+    "dmg": 2,
+    "torch": 262
+   },
+   "2": {
+    "turns": 93,
+    "dmg": 4,
+    "torch": 289
+   },
+   "3": {
+    "turns": 94,
+    "dmg": 3,
+    "torch": 262
+   },
+   "4": {
+    "turns": 110,
+    "dmg": 5,
+    "torch": 226
+   },
+   "5": {
+    "turns": 32,
+    "dmg": 0,
+    "torch": 274
+   }
+  },
+  "kills": 23
+ },
+ {
+  "seed": "BOT1309",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 521,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 108,
+    "dmg": 2,
+    "torch": 206
+   },
+   "2": {
+    "turns": 149,
+    "dmg": 1,
+    "torch": 217
+   },
+   "3": {
+    "turns": 78,
+    "dmg": 6,
+    "torch": 219
+   },
+   "4": {
+    "turns": 88,
+    "dmg": 4,
+    "torch": 211
+   },
+   "5": {
+    "turns": 98,
+    "dmg": 15,
+    "torch": 193
+   }
+  },
+  "kills": 28
+ },
+ {
+  "seed": "BOT1340",
+  "won": false,
+  "died": "a Mana Leech",
+  "floor": 4,
+  "turns": 324,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 73,
+    "dmg": 2,
+    "torch": 283
+   },
+   "2": {
+    "turns": 68,
+    "dmg": 3,
+    "torch": 265
+   },
+   "3": {
+    "turns": 79,
+    "dmg": 6,
+    "torch": 290
+   },
+   "4": {
+    "turns": 104,
+    "dmg": 29,
+    "torch": 186
+   }
+  },
+  "kills": 18
+ },
+ {
+  "seed": "BOT1371",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 408,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 56,
+    "dmg": 1,
+    "torch": 284
+   },
+   "2": {
+    "turns": 82,
+    "dmg": 0,
+    "torch": 270
+   },
+   "3": {
+    "turns": 110,
+    "dmg": 4,
+    "torch": 219
+   },
+   "4": {
+    "turns": 93,
+    "dmg": 8,
+    "torch": 126
+   },
+   "5": {
+    "turns": 67,
+    "dmg": 14,
+    "torch": 59
+   }
+  },
+  "kills": 19
+ },
+ {
+  "seed": "BOT1402",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 443,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 74,
+    "dmg": 1,
+    "torch": 245
+   },
+   "2": {
+    "turns": 108,
+    "dmg": 5,
+    "torch": 196
+   },
+   "3": {
+    "turns": 84,
+    "dmg": 3,
+    "torch": 238
+   },
+   "4": {
+    "turns": 82,
+    "dmg": 4,
+    "torch": 236
+   },
+   "5": {
+    "turns": 95,
+    "dmg": 4,
+    "torch": 221
+   }
+  },
+  "kills": 23
+ },
+ {
+  "seed": "BOT1433",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 467,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 88,
+    "dmg": 2,
+    "torch": 293
+   },
+   "2": {
+    "turns": 103,
+    "dmg": 3,
+    "torch": 278
+   },
+   "3": {
+    "turns": 106,
+    "dmg": 7,
+    "torch": 219
+   },
+   "4": {
+    "turns": 73,
+    "dmg": 0,
+    "torch": 226
+   },
+   "5": {
+    "turns": 97,
+    "dmg": 24,
+    "torch": 129
+   }
+  },
+  "kills": 25
+ },
+ {
+  "seed": "BOT1464",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 516,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 94,
+    "dmg": 1,
+    "torch": 261
+   },
+   "2": {
+    "turns": 112,
+    "dmg": 1,
+    "torch": 292
+   },
+   "3": {
+    "turns": 96,
+    "dmg": 4,
+    "torch": 263
+   },
+   "4": {
+    "turns": 88,
+    "dmg": 18,
+    "torch": 245
+   },
+   "5": {
+    "turns": 126,
+    "dmg": 4,
+    "torch": 199
+   }
+  },
+  "kills": 28
+ },
+ {
+  "seed": "BOT1495",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 413,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 76,
+    "dmg": 2,
+    "torch": 245
+   },
+   "2": {
+    "turns": 123,
+    "dmg": 1,
+    "torch": 210
+   },
+   "3": {
+    "turns": 52,
+    "dmg": 3,
+    "torch": 238
+   },
+   "4": {
+    "turns": 67,
+    "dmg": 5,
+    "torch": 251
+   },
+   "5": {
+    "turns": 95,
+    "dmg": 10,
+    "torch": 236
+   }
+  },
+  "kills": 21
+ },
+ {
+  "seed": "BOT1526",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 437,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 60,
+    "dmg": 1,
+    "torch": 257
+   },
+   "2": {
+    "turns": 75,
+    "dmg": 1,
+    "torch": 257
+   },
+   "3": {
+    "turns": 134,
+    "dmg": 3,
+    "torch": 253
+   },
+   "4": {
+    "turns": 100,
+    "dmg": 10,
+    "torch": 218
+   },
+   "5": {
+    "turns": 68,
+    "dmg": 9,
+    "torch": 230
+   }
+  },
+  "kills": 21
+ },
+ {
+  "seed": "BOT1557",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 431,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 103,
+    "dmg": 3,
+    "torch": 264
+   },
+   "2": {
+    "turns": 93,
+    "dmg": 3,
+    "torch": 207
+   },
+   "3": {
+    "turns": 85,
+    "dmg": 2,
+    "torch": 278
+   },
+   "4": {
+    "turns": 85,
+    "dmg": 4,
+    "torch": 193
+   },
+   "5": {
+    "turns": 65,
+    "dmg": 4,
+    "torch": 208
+   }
+  },
+  "kills": 23
+ },
+ {
+  "seed": "BOT1588",
+  "won": false,
+  "died": "a Mana Leech",
+  "floor": 4,
+  "turns": 266,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 65,
+    "dmg": 2,
+    "torch": 252
+   },
+   "2": {
+    "turns": 60,
+    "dmg": 1,
+    "torch": 272
+   },
+   "3": {
+    "turns": 86,
+    "dmg": 7,
+    "torch": 226
+   },
+   "4": {
+    "turns": 55,
+    "dmg": 15,
+    "torch": 251
+   }
+  },
+  "kills": 16
+ },
+ {
+  "seed": "BOT1619",
+  "won": false,
+  "died": "a Mana Leech",
+  "floor": 5,
+  "turns": 426,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 106,
+    "dmg": 1,
+    "torch": 235
+   },
+   "2": {
+    "turns": 75,
+    "dmg": 3,
+    "torch": 281
+   },
+   "3": {
+    "turns": 104,
+    "dmg": 2,
+    "torch": 289
+   },
+   "4": {
+    "turns": 120,
+    "dmg": 8,
+    "torch": 236
+   },
+   "5": {
+    "turns": 21,
+    "dmg": 5,
+    "torch": 286
+   }
+  },
+  "kills": 23
+ },
+ {
+  "seed": "BOT1650",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 425,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 87,
+    "dmg": 1,
+    "torch": 281
+   },
+   "2": {
+    "turns": 79,
+    "dmg": 4,
+    "torch": 286
+   },
+   "3": {
+    "turns": 94,
+    "dmg": 4,
+    "torch": 287
+   },
+   "4": {
+    "turns": 87,
+    "dmg": 2,
+    "torch": 272
+   },
+   "5": {
+    "turns": 78,
+    "dmg": 8,
+    "torch": 236
+   }
+  },
+  "kills": 23
+ },
+ {
+  "seed": "BOT1681",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 398,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 79,
+    "dmg": 1,
+    "torch": 240
+   },
+   "2": {
+    "turns": 95,
+    "dmg": 4,
+    "torch": 287
+   },
+   "3": {
+    "turns": 78,
+    "dmg": 4,
+    "torch": 277
+   },
+   "4": {
+    "turns": 93,
+    "dmg": 6,
+    "torch": 264
+   },
+   "5": {
+    "turns": 53,
+    "dmg": 4,
+    "torch": 275
+   }
+  },
+  "kills": 28
+ },
+ {
+  "seed": "BOT1712",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 382,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 64,
+    "dmg": 1,
+    "torch": 263
+   },
+   "2": {
+    "turns": 81,
+    "dmg": 5,
+    "torch": 289
+   },
+   "3": {
+    "turns": 123,
+    "dmg": 1,
+    "torch": 257
+   },
+   "4": {
+    "turns": 86,
+    "dmg": 4,
+    "torch": 216
+   },
+   "5": {
+    "turns": 28,
+    "dmg": 0,
+    "torch": 188
+   }
+  },
+  "kills": 24
+ },
+ {
+  "seed": "BOT1743",
+  "won": true,
+  "died": null,
+  "floor": 5,
+  "turns": 399,
+  "maxHit": 4,
+  "perFloor": {
+   "1": {
+    "turns": 63,
+    "dmg": 2,
+    "torch": 290
+   },
+   "2": {
+    "turns": 80,
+    "dmg": 3,
+    "torch": 222
+   },
+   "3": {
+    "turns": 64,
+    "dmg": 2,
+    "torch": 285
+   },
+   "4": {
+    "turns": 98,
+    "dmg": 6,
+    "torch": 238
+   },
+   "5": {
+    "turns": 94,
+    "dmg": 10,
+    "torch": 206
+   }
+  },
+  "kills": 20
+ },
+ {
+  "seed": "BOT1774",
+  "won": false,
+  "died": "a Warded Wisp",
+  "floor": 4,
+  "turns": 269,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 67,
+    "dmg": 2,
+    "torch": 287
+   },
+   "2": {
+    "turns": 89,
+    "dmg": 5,
+    "torch": 271
+   },
+   "3": {
+    "turns": 71,
+    "dmg": 5,
+    "torch": 200
+   },
+   "4": {
+    "turns": 42,
+    "dmg": 8,
+    "torch": 238
+   }
+  },
+  "kills": 15
+ },
+ {
+  "seed": "BOT1805",
+  "won": false,
+  "died": "a Warded Wisp",
+  "floor": 4,
+  "turns": 322,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 105,
+    "dmg": 1,
+    "torch": 285
+   },
+   "2": {
+    "turns": 87,
+    "dmg": 3,
+    "torch": 285
+   },
+   "3": {
+    "turns": 87,
+    "dmg": 7,
+    "torch": 296
+   },
+   "4": {
+    "turns": 43,
+    "dmg": 8,
+    "torch": 270
+   }
+  },
+  "kills": 18
+ },
+ {
+  "seed": "BOT1836",
+  "won": false,
+  "died": "a Mana Leech",
+  "floor": 5,
+  "turns": 400,
+  "maxHit": 2,
+  "perFloor": {
+   "1": {
+    "turns": 88,
+    "dmg": 2,
+    "torch": 234
+   },
+   "2": {
+    "turns": 62,
+    "dmg": 0,
+    "torch": 252
+   },
+   "3": {
+    "turns": 101,
+    "dmg": 5,
+    "torch": 237
+   },
+   "4": {
+    "turns": 78,
+    "dmg": 6,
+    "torch": 159
+   },
+   "5": {
+    "turns": 71,
+    "dmg": 13,
+    "torch": 88
+   }
+  },
+  "kills": 23
+ }
+]

@@ -1,0 +1,805 @@
+{
+ "AC-02": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "ascii_non_ascii_files": {},
+    "node_check_exit": 0,
+    "node_check_stderr": "",
+    "doctype_first": true,
+    "meta_utf8": true,
+    "inline_js_lines": 1798
+   },
+   {
+    "ok": true,
+    "math_random_occurrences": 0
+   }
+  ]
+ },
+ "AC-03": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "same_seed_identical_floors_1_to_5": true,
+    "different_seed_differs_per_floor": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "ok": true,
+    "hud_seed": "ABC123",
+    "screenshot": "tools/shots/ac03_hud_seed.png"
+   },
+   {
+    "ok": true,
+    "title_autoseed": "GEGCMM",
+    "typed_on_title": "QUEST7",
+    "run_seed": "QUEST7",
+    "floor1_matches_newRun": true
+   },
+   {
+    "ok": true,
+    "url": "index.html?seed=URL42X",
+    "title_seed": "URL42X",
+    "run_seed": "URL42X",
+    "floor1_matches_newRun": true
+   }
+  ]
+ },
+ "AC-04": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "seeds": 30,
+    "floors_checked": 150,
+    "failures": [],
+    "min_enemy_chebyshev_distance_at_start": 7
+   },
+   {
+    "ok": true,
+    "extra_stress_seeds": 300,
+    "generation_exceptions": 0,
+    "min_dist": 7,
+    "unreachable_exits": 0,
+    "floor5_without_warden": 0
+   }
+  ]
+ },
+ "AC-05": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "idle_1500ms_state_identical": true,
+    "turn": 0
+   },
+   {
+    "ok": true,
+    "one_key_one_turn": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "ok": true,
+    "keys_sent_synchronously": [
+     "1",
+     "Enter",
+     "Space",
+     "Space",
+     "ArrowRight"
+    ],
+    "fsm_after": "ANIMATING",
+    "turns_spent": 1,
+    "mp_after": 7
+   },
+   {
+    "ok": true,
+    "fsm_after_400ms": "PLAYER_INPUT",
+    "max_block_ms": "<=250 by design (beam 200)"
+   }
+  ]
+ },
+ "AC-06": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "fov_radius": 7,
+    "visible_tiles": 55,
+    "remembered_tiles": 16,
+    "unseen_tiles": 1079,
+    "mean_luma_visible_floor": 52.9,
+    "mean_luma_remembered_floor": 20.0,
+    "max_luma_unseen_floor": 0.0,
+    "screenshot": "tools/shots/ac06_fov_fog.png"
+   }
+  ]
+ },
+ "AC-07": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "mp_0_to": 2,
+    "rat_hp_3_to": 1,
+    "log": [
+     "Floor 1 - Flooded Cellars. Bump into rats to strike. Find the stairs and press > to descend. ? = help.",
+     "You hit the Grave Rat for 2."
+    ]
+   },
+   {
+    "ok": true,
+    "wait_mp": [
+     2,
+     3
+    ],
+    "wait_torch": [
+     299,
+     298
+    ]
+   }
+  ]
+ },
+ "AC-08": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "bolt_preview": {
+     "kind": "spell",
+     "slot": 1,
+     "dx": 1,
+     "dy": 0,
+     "cx": 4,
+     "cy": 5
+    },
+    "esc_cancel_mp_turn": [
+     10,
+     0
+    ],
+    "step_preview_cursor": [
+     8,
+     5
+    ],
+    "rightclick_cancel_mp_turn": [
+     10,
+     0
+    ],
+    "screenshots": [
+     "tools/shots/ac08_ember_bolt_preview.png",
+     "tools/shots/ac08_shadow_step_preview.png"
+    ]
+   },
+   {
+    "ok": true,
+    "step_cursor_start": [
+     8,
+     5
+    ],
+    "cursor_after_ArrowDown": [
+     8,
+     6
+    ],
+    "bolt_cast_mp": [
+     10,
+     7
+    ],
+    "bolt_log": [
+     "Your Ember Bolt hits the Grave Rat for 4.",
+     "The Grave Rat is destroyed."
+    ],
+    "step_cast_mp": [
+     7,
+     3
+    ],
+    "step_moved_from_to": [
+     {
+      "x": 4,
+      "y": 5
+     },
+     {
+      "x": 8,
+      "y": 6
+     }
+    ]
+   }
+  ]
+ },
+ "AC-09": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "disguises_per_seed": {
+     "DISGA": [
+      "Rose Potion",
+      "Ochre Potion",
+      "Bile Potion",
+      "Cobalt Potion",
+      "Scroll titled RAX QUO",
+      "Scroll titled THAL BEL",
+      "Scroll titled IL ARK",
+      "Scroll titled OTH MOR"
+     ],
+     "DISGB": [
+      "Violet Potion",
+      "Ochre Potion",
+      "Crimson Potion",
+      "Cobalt Potion",
+      "Scroll titled KESH MOR",
+      "Scroll titled VOR ZEN",
+      "Scroll titled DRA IL",
+      "Scroll titled QUO UMA"
+     ],
+     "DISGC": [
+      "Cobalt Potion",
+      "Teal Potion",
+      "Ochre Potion",
+      "Violet Potion",
+      "Scroll titled RAX UMA",
+      "Scroll titled OTH IL",
+      "Scroll titled DRA QUO",
+      "Scroll titled ZEN SEP"
+     ]
+    }
+   },
+   {
+    "ok": true,
+    "known_after_pickup": false,
+    "known_after_carrying_3_turns": false,
+    "after_drinking": [
+     "IDENTIFIED! The Ashen Potion is a Potion of Stoneskin."
+    ],
+    "identifying_actions": "drink, read, throw (game-design.md section 9)"
+   },
+   {
+    "ok": true,
+    "after_throw_remaining_stack": {
+     "slot": 1,
+     "category": "potion",
+     "name": "Potion of Mana Surge",
+     "known": true,
+     "throwable": true,
+     "count": 1
+    },
+    "rules": {
+     "throwIdentifies": true,
+     "hasThrow": true
+    }
+   },
+   {
+    "ok": true,
+    "used_at_1hp_name_hp_screen": [
+     [
+      "Potion of Mend Wounds",
+      6,
+      "playing",
+      null
+     ],
+     [
+      "Potion of Mana Surge",
+      1,
+      "playing",
+      null
+     ],
+     [
+      "Potion of Stoneskin",
+      1,
+      "playing",
+      null
+     ],
+     [
+      "Potion of Confusion",
+      1,
+      "playing",
+      null
+     ],
+     [
+      "Scroll of Clairvoyance",
+      1,
+      "playing",
+      null
+     ],
+     [
+      "Scroll of Haste",
+      1,
+      "playing",
+      null
+     ],
+     [
+      "Scroll of Thunderclap",
+      1,
+      "playing",
+      4
+     ],
+     [
+      "Scroll of Rust",
+      1,
+      "playing",
+      null
+     ]
+    ],
+    "note": "Thunderclap self-hit stops at 1 HP; it also killed its 3 adjacent rats"
+   },
+   {
+    "ok": true,
+    "effects": {
+     "good": [
+      "Mend Wounds",
+      "Mana Surge",
+      "Stoneskin",
+      "Clairvoyance",
+      "Haste"
+     ],
+     "risky": [
+      "Confusion",
+      "Thunderclap",
+      "Rust"
+     ]
+    },
+    "categories": [
+     "Murky Potions (drink / throw)",
+     "Unmarked Scrolls (read)"
+    ]
+   }
+  ]
+ },
+ "AC-11": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "grave_rat_walked_to_adjacent": {
+     "type": "Grave Rat",
+     "x": 40,
+     "y": 14,
+     "hp": 3,
+     "maxHp": 3,
+     "dmg": 1,
+     "awake": true,
+     "warded": false,
+     "armor": 0,
+     "stun": 0,
+     "confused": 0,
+     "aiming": false,
+     "windup": 0,
+     "stagger": 0
+    },
+    "bite_damage": 1
+   },
+   {
+    "ok": true,
+    "wisp_after_melee": {
+     "hp": 5,
+     "warded": true
+    },
+    "wisp_after_ember_bolt": {
+     "hp": 1,
+     "warded": false
+    },
+    "wisp_after_second_melee": "destroyed"
+   },
+   {
+    "ok": true,
+    "mana_leech_mp_8_plus_wait_1_minus_drain_2": 7,
+    "log": "The Mana Leech bites you for 1 and drains 2 MP."
+   },
+   {
+    "ok": true,
+    "gargoyle_stationary": true,
+    "lane_tiles_telegraphed": 7,
+    "bolt_damage_next_turn": 4,
+    "screenshot": "tools/shots/ac10_gargoyle_lane_telegraph.png"
+   },
+   {
+    "ok": true,
+    "heart_warden": "2-turn telegraphed slam verified above; seals and bypass in AC-12"
+   }
+  ]
+ },
+ "AC-10": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "gargoyle_lane_marked_turn_before": true,
+    "damage": 4,
+    "cap": 4
+   },
+   {
+    "ok": true,
+    "dodged_by_stepping_out_of_lane": true,
+    "log": [
+     "A Gargoyle Sentry locks onto your lane! Step out of the orange line.",
+     "The stone bolt cracks against empty floor. Dodged!"
+    ]
+   },
+   {
+    "ok": true,
+    "windup_marked_turns": [
+     2,
+     1
+    ],
+    "slam_tiles": 14,
+    "slam_damage": 4,
+    "warden_staggered_turns": 3,
+    "warden_armor_while_staggered": 0,
+    "screenshot": "tools/shots/ac10_warden_slam_telegraph.png"
+   },
+   {
+    "ok": true,
+    "max_single_hit_over_60_bot_runs": 4,
+    "cap": "floor(0.4 x 10) = 4"
+   }
+  ]
+ },
+ "AC-12": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "bot_runs": 60,
+    "bot_wins": 42,
+    "win_turns_median": 426.0,
+    "note": "rule-abiding bot (no god mode / debug), explores without map knowledge, wins by Shadow Step bypass"
+   },
+   {
+    "ok": true,
+    "warden_killed": true,
+    "seals_after_kill": 0,
+    "relight_screen": "victory",
+    "screenshot": "tools/shots/ac12_victory.png"
+   },
+   {
+    "ok": true,
+    "walking_into_seal_blocked": true,
+    "shadow_step_onto_altar_with_warden_alive": true,
+    "relight_screen": "victory"
+   }
+  ]
+ },
+ "AC-13": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "death_screen": "dead",
+    "cause": "a Grave Rat",
+    "restart_wallclock_s": 0.011,
+    "restart_inpage_ms": 1.8,
+    "new_seed": "2WMXMH",
+    "old_seed": "DIE2",
+    "floor": 1,
+    "hp": 10,
+    "turn": 0,
+    "screenshot": "tools/shots/ac13_death_summary.png"
+   },
+   {
+    "ok": true,
+    "shift_r_midrun_new_seed": [
+     "CTK4KW",
+     "CQ2W7H"
+    ]
+   }
+  ]
+ },
+ "AC-14": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "best_before_reload": {
+     "deepest": 5,
+     "bestTurns": 1,
+     "totalKills": 1351,
+     "wins": 44,
+     "runs": 65,
+     "bestSeed": "BOSS2",
+     "bestSeedFloor": 5
+    },
+    "best_after_reload": {
+     "deepest": 5,
+     "bestTurns": 1,
+     "totalKills": 1351,
+     "wins": 44,
+     "runs": 65,
+     "bestSeed": "BOSS2",
+     "bestSeedFloor": 5
+    },
+    "storage_key": [
+     "emberdeep.best.v1"
+    ]
+   }
+  ]
+ },
+ "AC-15": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "layout": {
+     "canvas": {
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 680
+     },
+     "map": {
+      "x": 20,
+      "y": 80,
+      "w": 920,
+      "h": 500
+     },
+     "hud": {
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 76
+     },
+     "log": {
+      "x": 0,
+      "y": 584,
+      "w": 960,
+      "h": 96
+     }
+    },
+    "log_tail_4": [
+     "The keep is cold. Relight the Heartflame five floors below before your torch dies.",
+     "Floor 1 - Flooded Cellars. Bump into rats to strike. Find the stairs and press > to descend. ? = help."
+    ],
+    "code": "drawLog(): G.log.slice(-4); drawMap() clips to MAP rect",
+    "screenshot": "tools/shots/ac15_layout.png"
+   }
+  ]
+ },
+ "AC-16": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "shake_right_after_hit": 2.96,
+    "shake_after_260ms": 0,
+    "active_after_760ms": 0,
+    "kinds_right_after_hit": [
+     "float",
+     "lunge",
+     "flash",
+     "float"
+    ]
+   }
+  ]
+ },
+ "AC-17": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "keys": {
+     "ArrowUp": true,
+     "ArrowDown": true,
+     "ArrowLeft": true,
+     "ArrowRight": true,
+     "w": true,
+     "a": true,
+     "s": true,
+     "d": true,
+     "k": true,
+     "j": true,
+     "h": true,
+     "l": true,
+     "y": true,
+     "u": true,
+     "b": true,
+     "n": true,
+     "wait ' '": true,
+     "wait '.'": true,
+     "spell 1": true,
+     "spell 2": true,
+     "spell 3": true,
+     "spell 4": true,
+     "inventory i": true,
+     "inventory e": true,
+     "inventory number uses": true,
+     "T + direction throws": true,
+     "? help, any key closes": true,
+     "M mute": true,
+     "descend >": true,
+     "descend Enter": true,
+     "transition skippable with Enter": true,
+     "R on death screen": true,
+     "Enter relights on Floor 5, R on victory screen": true
+    },
+    "controls_hook": [
+     {
+      "key": "Arrows, WASD, or vi-keys h j k l",
+      "action": "move / attack in 4 directions"
+     },
+     {
+      "key": "y u b n",
+      "action": "move / attack diagonally"
+     },
+     {
+      "key": "Space or .",
+      "action": "wait one turn (focus: +1 MP)"
+     },
+     {
+      "key": "1 2 3 4",
+      "action": "select spell, then aim; Enter or same key casts; Esc cancels"
+     },
+     {
+      "key": "I or E",
+      "action": "open inventory; then a number uses that item, T + direction throws it (potions only)"
+     },
+     {
+      "key": "> or Enter",
+      "action": "descend stairs / relight the Heartflame on Floor 5"
+     },
+     {
+      "key": "?",
+      "action": "help overlay (any key closes it)"
+     },
+     {
+      "key": "M",
+      "action": "mute"
+     },
+     {
+      "key": "R",
+      "action": "new run (on the death and victory screens; mid-run Shift+R)"
+     }
+    ]
+   }
+  ]
+ },
+ "AC-18": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "two_enemies_in_line": {
+     "type": "throw",
+     "ok": true,
+     "spent": true,
+     "msg": "",
+     "land": {
+      "x": 14,
+      "y": 12
+     },
+     "hit": "Grave Rat"
+    },
+    "first_enemy_confused": 5,
+    "wall_at_distance": 3,
+    "wall_throw": {
+     "type": "throw",
+     "ok": true,
+     "spent": true,
+     "msg": "",
+     "land": {
+      "x": 4,
+      "y": 20
+     },
+     "hit": null
+    }
+   }
+  ]
+ },
+ "AC-19": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "torch_drain_over_10_waits": 10,
+    "descend_does_not_refill": [
+     290,
+     289
+    ],
+    "fov_radius_at_0": 2,
+    "hp_over_10_dark_turns": [
+     10,
+     10,
+     10,
+     10,
+     9,
+     9,
+     9,
+     9,
+     9,
+     8,
+     8
+    ],
+    "after_oil_flask": 80,
+    "fov_radius_after_oil": 7,
+    "screenshot": "tools/shots/ac19_darkness.png"
+   }
+  ]
+ },
+ "AC-20": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "features": {
+     "Frost Ward (5 MP, 3 dmg adjacent, stun 2)": true,
+     "Mending Light (4 MP, +3 HP)": true,
+     "Longsword 3 dmg": true,
+     "Warhammer 30% stun (stuns in 30 swings)": true,
+     "Rune Trap 3-turn cycle, 2 dmg": true,
+     "floating numbers / hit flash / shake / lunge / recoil": true,
+     "floor transition (900 ms, Enter skips)": true,
+     "Web Audio SFX started on key press, M mutes": true
+    },
+    "warhammer_stuns": "9/30",
+    "screenshot": "tools/shots/ac20_floor_transition.png"
+   }
+  ]
+ },
+ "AC-21": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "runs": 60,
+    "floor1_cleared": 60,
+    "wins": 42,
+    "deaths_by_floor": {
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 10,
+     "5": 8
+    },
+    "per_floor": {
+     "1": {
+      "n": 60,
+      "avg_turns": 79,
+      "avg_hp_lost": 2.2
+     },
+     "2": {
+      "n": 60,
+      "avg_turns": 84,
+      "avg_hp_lost": 2.5
+     },
+     "3": {
+      "n": 60,
+      "avg_turns": 94,
+      "avg_hp_lost": 4.3
+     },
+     "4": {
+      "n": 60,
+      "avg_turns": 86,
+      "avg_hp_lost": 6.2
+     },
+     "5": {
+      "n": 50,
+      "avg_turns": 79,
+      "avg_hp_lost": 11.2
+     }
+    },
+    "max_single_hit": 4
+   }
+  ]
+ },
+ "AC-01": {
+  "pass": true,
+  "evidence": [
+   {
+    "ok": true,
+    "url": "file://.../game/index.html",
+    "console_errors": [],
+    "network_requests": [],
+    "requests_seen": [
+     "index.html",
+     "levels.js"
+    ]
+   }
+  ]
+ }
+}
